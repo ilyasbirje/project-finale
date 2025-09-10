@@ -1,0 +1,116 @@
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#define max_j 23
+#define max 50
+
+struct joueur {
+	char id[max_j][max];
+	char nom[max_j][max];
+	char prenom[max_j][max];
+	int numero[max_j];
+	int  but[max_j];
+	int age[max_j];
+	char date_de_inscription[max_j][max];
+//	char statut[max_j][max];
+	char post[max_j][max];
+};
+
+
+int main() {
+	
+	struct joueur j ;
+	int nouveau_joueur = 0;
+	int n;
+	int menu = 8;
+	int choix,choix1,choix2,choix3,choix4,choix5,choix6;
+	
+	
+	for(menu = 0; menu < 8 ; menu++) {
+	printf("\n----BIENVENUE----\n");
+	 printf("Si vous voulez Afficher la liste de tous les joueurs : tapé (2) : \n");
+	    printf("Si vous voulez Modifier un joueur : tapé (3) : \n");
+	     printf("Si vous voulez Supprimer un joueur : tapé (4) : \n");
+	       printf("Si vous voulez Rechercher un joueur : tapé (5) : \n");
+	         printf("Statistiques de leqsuipe :  tapé (6) : \n");
+	          printf("EXIT (0) : \n"); 
+				printf("---------------\n");
+					printf("Entre un choix : \n");
+						scanf("%d", &choix);
+		
+		switch(choix) {
+	
+	case 1:
+		//ajouter un seule joueur ou plus 2 joueur jsuque 23.
+printf("Vous voulez ajouter un joueur ou plusieur joueur ? \n si vous voulez un seul joueur tapez (1) \n si vous voulez ajouter plusiuer joueur tapez (2) \n");
+scanf("%d", &choix2);
+if(choix2 == 1) {
+		printf("Entrer les information du joueurs  : ");
+
+	//la fonction ajoute 1 joueur sauf rerun
+	for (int i = 0; i < nouveau_joueur ; i++ ){
+		printf("Le ID du joueur : \n");
+scanf("%d", &j.id[i]);
+
+		printf("Le nom du joueur : \n");
+scanf("%s", j.nom[i]);
+	
+		printf("Le prenom du joueur : \n");
+	scanf("%s", j.prenom[i]);
+	
+		printf("L'age du joueur : \n");
+	scanf("%d", &j.age[i]);
+	
+		printf("Les buts : \n");
+	scanf("%d", &j.but[i]);
+	
+		printf("Le numero de maillot du joueur : \n");
+	scanf("%d", &j.numero[i]);
+	
+		printf("La date de l''inscription du joueur : \n");
+	scanf("%s", j.date_de_inscription[i]);
+	
+	nouveau_joueur++;
+/*	printf("Entrer les information du joueur  : ");
+	scanf("%s", j.post[i]);
+*/
+}
+}
+    if(choix2 == 2) {
+
+		printf("Entrer les information du joueur  : ");
+
+	//la fonction ajoute 1 joueur sauf re
+	for (int i = 0; i < nouveau_joueur ; i++ ){
+		printf("Le ID du joueur : \n");
+scanf("%d", &j.id[i]);
+
+		printf("Le nom du joueur : \n");
+scanf("%s", j.nom[i]);
+	
+		printf("Le prenom du joueur : \n");
+	scanf("%s", j.prenom[i]);
+	
+		printf("L'age du joueur : \n");
+	scanf("%d", &j.age[i]);
+	
+		printf("Les buts : \n");
+	scanf("%d", &j.but[i]);
+	
+		printf("Le numero de maillot du joueur : \n");
+	scanf("%d", &j.numero[i]);
+	
+		printf("La date de l''inscription du joueur : \n");
+	scanf("%s", j.date_de_inscription[i]);
+	
+	nouveau_joueur++;
+return;
+}
+}
+
+		} // switch
+	}//boucle menu
+
+	return 0;
+}
